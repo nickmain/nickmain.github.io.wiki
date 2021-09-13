@@ -10,7 +10,7 @@ sadl ja
 
 [[test.png]]
 
-```
+```swift
     private func addItem() {
         withAnimation {
             let newItem = Item(context: viewContext)
