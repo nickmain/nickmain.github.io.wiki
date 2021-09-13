@@ -31,4 +31,4 @@ This is [[a link to another note|another note]]
 
 #tag
 &delta;&euro;
-[[Link Text|nameofwikipage]]
+[[Link Text]]
