@@ -12,4 +12,5 @@ stateDiagram
       a --> b
     }
     B --> D
+    a --> D
 ```
